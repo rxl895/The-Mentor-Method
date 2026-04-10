@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Website dependencies
+website/node_modules/
+website/.docusaurus/
+website/build/
+
