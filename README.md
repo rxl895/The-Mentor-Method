@@ -1,7 +1,7 @@
 # The Mentor Method 🎓
 **A Strategic Framework for Mastering Algorithmic Patterns**
 
-Designed by a PhD student to bridge the gap between "solving a problem" and "engineering a solution." This repository uses the **UMPIRE** methodology to help students build mental models for the most common technical interview patterns.
+Designed to bridge the gap between "solving a problem" and "engineering a solution." This repository uses the **UMPIRE** methodology to help students build mental models for the most common technical interview patterns.
 
 ## 🚀 The UMPIRE Framework
 1. **Understand**: Clarify constraints and edge cases.
