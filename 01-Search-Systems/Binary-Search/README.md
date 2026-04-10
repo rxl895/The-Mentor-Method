@@ -1,21 +1,3 @@
----
-slug: /binary-search
-title: Binary Search Mastery
-sidebar_label: 01. Binary Search
----
-
-# Binary Search Mastery
-
-Welcome to the first module of The Mentor Method.
-
-## UMPIRE Method
-* **U**nderstand: Sorted array, target value.
-* **M**atch: Divide and conquer.
-* **P**lan: Left and right pointers...
-
-```zsh
-# Your Python code here
-
 # 🔍 Binary Search Mastery
 
 Binary Search is the gold standard for searching sorted datasets. It represents the jump from "Linear Thinking" ($O(n)$) to "Logarithmic Efficiency" ($O(\log n)$).
